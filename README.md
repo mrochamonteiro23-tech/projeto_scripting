@@ -1,2 +1,10 @@
-# projeto_scripting
-repositório do projeto da disciplina Tecnologias de Scripting e Automação
+# projero_scripting
+
+## Autores
+Matilde Monteiro,
+Guilherme Amorim
+
+## Ideia do Projeto
+Por decidir
+
+
